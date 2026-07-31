@@ -1,0 +1,17 @@
+.sidebar-link {
+  padding: 14px 18px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  margin-bottom: 8px;
+}
+
+.sidebar-link:hover {
+  background: #2563eb;
+  padding-left: 25px;
+  color: white !important;
+}
+
+.active {
+  background: #2563eb !important;
+  color: white !important;
+}

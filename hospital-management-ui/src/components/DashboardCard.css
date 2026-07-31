@@ -1,0 +1,55 @@
+.dashboard-card{
+
+display:flex;
+align-items:center;
+padding:25px;
+background:white;
+border-radius:18px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.3s;
+cursor:pointer;
+
+}
+
+.dashboard-card:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 20px 40px rgba(0,0,0,.15);
+
+}
+
+.card-icon{
+
+width:70px;
+height:70px;
+border-radius:18px;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:30px;
+
+}
+
+.card-content{
+
+margin-left:20px;
+
+}
+
+.card-content h5{
+
+color:#666;
+
+margin-bottom:8px;
+
+}
+
+.card-content h2{
+
+font-weight:700;
+
+margin:0;
+
+}
